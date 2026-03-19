@@ -4,7 +4,7 @@
 
 ---
 ## Complete Project Demo and Explanation
-![mqdefault](https://github.ecodesamsung.com/SRIB-PRISM/QueryBasedReports/assets/38880/4db00dd3-6754-4ba0-99c6-798ecf3d0e3a)
+<img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/13a4c8b8-8ff7-487f-ad65-8d6dd78e7bb4" />
 
 https://youtu.be/5Ied6-Ck5FE
 
@@ -29,10 +29,12 @@ Think of it as giving your spreadsheets a brain.
 ---
 
 ## Project Workflow
-<img width="1393" alt="image" src="https://github.ecodesamsung.com/SRIB-PRISM/QueryBasedReports/assets/38888/05c1005e-b915-4501-8275-b33b5f08e141">
+<img width="2786" height="1568" alt="image" src="https://github.com/user-attachments/assets/dceac2cd-e379-4446-b242-520a28952460" />
+
 
 ## User Query Flow
-<img width="715" alt="image" src="https://github.ecodesamsung.com/SRIB-PRISM/QueryBasedReports/assets/38888/ef691bd8-ca86-44e7-ba7f-e80ebaa4c871">
+<img width="1430" height="1914" alt="image" src="https://github.com/user-attachments/assets/d5b0f523-c0ad-4cd0-86f1-8ba3f9c50ad0" />
+
 
 ---
 
